@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "188422054211",
+    "project_id": "homelyx-89b14",
+    "storage_bucket": "homelyx-89b14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188422054211:android:8f44a93c2cbb2f59104ff6",
+        "android_client_info": {
+          "package_name": "com.homelyx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188422054211-cpo34t2g6kd0eij4abb6sevlr13mpsnk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.homelyx",
+            "certificate_hash": "b2b041afc859134e285ce9ccaaf310466d001ef6"
+          }
+        },
+        {
+          "client_id": "188422054211-cqagdablt723dc7pre5s1o8q0jn3e1ng.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRqpxQHSHD_woKMDbmj-zLGHFZO91QFNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188422054211-cqagdablt723dc7pre5s1o8q0jn3e1ng.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188422054211:android:56817c6c108b8b18104ff6",
+        "android_client_info": {
+          "package_name": "com.homelyxvendor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188422054211-cqagdablt723dc7pre5s1o8q0jn3e1ng.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRqpxQHSHD_woKMDbmj-zLGHFZO91QFNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188422054211-cqagdablt723dc7pre5s1o8q0jn3e1ng.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188422054211:android:384ba970164c619a104ff6",
+        "android_client_info": {
+          "package_name": "com.homelyxxx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188422054211-cqagdablt723dc7pre5s1o8q0jn3e1ng.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRqpxQHSHD_woKMDbmj-zLGHFZO91QFNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188422054211-cqagdablt723dc7pre5s1o8q0jn3e1ng.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
